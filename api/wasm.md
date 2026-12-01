@@ -1,6 +1,11 @@
 # WASM
 
-**Wickra ZK — for WASM. `npm install wickra-zk-wasm` — pure WebAssembly, runs anywhere a modern JS engine does.**
+**Wickra ZK — for WASM. `npm install wickra-zk-wasm` — the verifying side, in pure WebAssembly: check a proof in the browser or any modern JS engine.**
+
+The WASM build verifies; it does not prove. Producing a proof runs the RISC Zero
+prover, which needs a native machine — use the CLI or any native binding
+(Rust, Python, Node, C, C#, Go, Java, R) to prove, and this package to check the
+result wherever it lands.
 
 ```bash
 npm install wickra-zk-wasm

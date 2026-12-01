@@ -1,15 +1,17 @@
 ---
 layout: home
-title: "Wickra ZK — Prove a backtest in zero knowledge: on-chain-verifiable performance without revealing the data or the strategy behind it"
+title: "Wickra ZK — prove a backtest in zero knowledge"
 titleTemplate: false
 
 hero:
-  name: "Wickra ZK"
+  name: "Wickra ZK "
   text: "Prove it without showing it."
   tagline: "Zero-knowledge, on-chain-verifiable backtest performance — without revealing your data or your strategy."
   image:
     src: /wickra-mark.svg
     alt: "Wickra ZK"
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub

@@ -3,13 +3,7 @@ title: Benchmarks
 description: "Measured by the wickra-zk-bench Criterion suite (crates/wickra-zk-bench/benches/prove.rs) on the momentum golden case -- a fast/slow SMA cross over sym-01, 48 OHLCV bars -- on…"
 ---
 
-# Benchmarks
-
-::: tip Looking for the indicator library's numbers?
-This page is about Wickra ZK. Wickra's own indicator benchmarks — the
-comparison against TA-Lib, talipp, pandas-ta and the other Rust TA crates —
-live at [wickra.org](https://wickra.org/benchmarks).
-:::
+# Wickra ZK benchmarks
 
 Measured by the `wickra-zk-bench` Criterion suite (`crates/wickra-zk-bench/benches/prove.rs`)
 on the `momentum` golden case -- a fast/slow SMA cross over `sym-01`, 48 OHLCV
@@ -59,5 +53,3 @@ with g++ and seconds with clang) and no Windows host. `bench.yml` runs the
 production suite nightly under a six-hour budget: Criterion's minimum of ten
 samples at seventeen minutes a proof, plus one warm-up proof and the receipt
 the verify bench checks, is close to three and a half hours.
-
-The numbers above are the ones in the repository's [`BENCHMARKS.md`](https://github.com/wickra-lib/wickra-zk/blob/main/BENCHMARKS.md), measured with the commands it names.

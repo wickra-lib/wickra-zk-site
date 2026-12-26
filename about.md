@@ -12,11 +12,13 @@ The two things people want from a track record are in tension: it should be chec
 
 ## Open source
 
-Released under the **MIT OR Apache-2.0** license — permissive, OSI-approved and
-free for any use, including commercial. Source, issues and releases on
-[GitHub](https://github.com/wickra-lib/wickra-zk).
+The compiled guest is committed to
+[wickra-lib/wickra-zk](https://github.com/wickra-lib/wickra-zk), and a CI job rebuilds it
+from source and fails on a single differing byte. License:
+[MIT](https://github.com/wickra-lib/wickra-zk/blob/main/LICENSE-MIT) or
+[Apache-2.0](https://github.com/wickra-lib/wickra-zk/blob/main/LICENSE-APACHE).
 
 ## Disclaimer
 
-Wickra ZK is software, **not** a trading system, and is provided **as-is with no
-warranty**. It does not give financial advice. Use it at your own risk.
+A valid receipt vouches for a past computation, not for the trader behind it.
+The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.

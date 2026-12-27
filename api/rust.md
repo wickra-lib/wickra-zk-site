@@ -3,7 +3,7 @@
 The native crate — the same engine every other binding of Wickra ZK wraps.
 
 ```bash
-cargo add wickra-zk
+cargo add wickra-zk-host
 ```
 
 ```rust

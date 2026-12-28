@@ -1,15 +1,17 @@
 ---
 layout: home
-title: "Wickra ZK — Prove a backtest in zero knowledge: on-chain-verifiable performance without revealing the data or the strategy behind it"
+title: "Wickra ZK — prove a backtest in zero knowledge"
 titleTemplate: false
 
 hero:
-  name: "Wickra ZK"
+  name: "Wickra ZK "
   text: "Prove it without showing it."
   tagline: "Zero-knowledge, on-chain-verifiable backtest performance — without revealing your data or your strategy."
   image:
     src: /wickra-mark.svg
     alt: "Wickra ZK"
+    width: 320
+    height: 320
   actions:
     - theme: brand
       text: View on GitHub
@@ -37,7 +39,7 @@ features:
 const installTabs = [
   { label: 'Python', lang: 'bash', code: 'pip install wickra-zk' },
   { label: 'Node', lang: 'bash', code: 'npm install wickra-zk' },
-  { label: 'Rust', lang: 'bash', code: 'cargo add wickra-zk' },
+  { label: 'Rust', lang: 'bash', code: 'cargo add wickra-zk-host' },
   { label: 'WASM', lang: 'bash', code: 'npm install wickra-zk-wasm' },
   { label: 'C', lang: 'bash', code: '# prebuilt header + library from GitHub releases:\n# github.com/wickra-lib/wickra-zk/releases' },
   { label: 'C#', lang: 'bash', code: 'dotnet add package Wickra.Zk' },
@@ -49,20 +51,19 @@ const installTabs = [
 
 ## Install
 
-The same engine from every language — native Rust, Python, Node.js and WASM, plus a C
-ABI for C, C++, C#, Go, Java and R.
+Every native package proves and verifies. The WASM one only verifies: the prover is a
+RISC Zero program and needs a real machine, a receipt can be checked in a browser tab.
 
 <InstallTabs :tabs="installTabs" />
 
-The [API pages](/api/rust) carry a quick start per language; the
-[repository README](https://github.com/wickra-lib/wickra-zk#readme) the same in one place.
+How a proof is made and checked, language by language: [API pages](/api/rust).
 
 ## Built on the Wickra core
 
-Wickra ZK is part of the [Wickra](https://wickra.org) ecosystem — one indicator core,
-twenty-three products, the same ten-language binding surface in every one of them,
-checked byte-for-byte by a golden corpus in every repository.
+Inside the zkVM guest runs [`wickra-backtest`](https://github.com/wickra-lib/wickra-backtest)
+itself, over the indicators of [`wickra-core`](https://github.com/wickra-lib/wickra), and the
+report is hashed the way [`wickra-proof`](https://github.com/wickra-lib/wickra-proof) hashes it.
+What the receipt attests is that very computation, not a model of it.
 
-> Wickra ZK is a software library, not a trading system, and gives no financial
-> advice — its outputs are deterministic transforms of the input data and do not
-> predict future returns. Use it at your own risk.
+> A proof says a backtest had this result. It does not say the strategy will repeat it.
+> The [Wickra disclaimer](https://wickra.org/about#disclaimer) applies.

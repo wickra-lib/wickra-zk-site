@@ -1,8 +1,8 @@
 version: 2
 
 # One pull request a month for the whole repository: every entry below joins the group `all`. The schedule and the
-# commit message are the group's -- GitHub refuses a commit-message in an entry of a group -- and what an entry leaves
-# out is said there by its `ignore`. An entry with a limit of 0 stays outside: it opens security updates alone.
+# commit message are the group's -- GitHub refuses a commit-message or a limit in an entry of a group -- and what an
+# entry leaves out is said there by its `ignore`. An entry with a limit of 0 stays outside: security updates alone.
 multi-ecosystem-groups:
   all:
     schedule:
@@ -19,7 +19,6 @@ updates:
     directory: "/"
     multi-ecosystem-group: all
     patterns: ["*"]
-    open-pull-requests-limit: 10
     cooldown:
       default-days: 7
 
@@ -29,6 +28,5 @@ updates:
     directory: "/"
     multi-ecosystem-group: all
     patterns: ["*"]
-    open-pull-requests-limit: 10
     cooldown:
       default-days: 7
